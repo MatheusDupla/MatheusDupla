@@ -26,5 +26,7 @@ Gosto de resolver bugs, criar funcionalidades novas e melhorar o que já existe,
  
 <img alt="Sequência de contribuições" src="https://github-readme-streak-stats.herokuapp.com/?user=MatheusMarafon&theme=github-dark&hide_border=true" />
  
+<img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/MatheusMarafon/MatheusMarafon/output/github-contribution-grid-snake-dark.svg" />
+ 
 </div>
  
