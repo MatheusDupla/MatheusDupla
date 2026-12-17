@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="150" viewBox="0 0 480 150" role="img" aria-label="Encarregado na LGPD">
+  <rect x="1" y="1" width="478" height="148" rx="14" fill="#0d1117" stroke="#30363d"/>
+  <rect x="1" y="24" width="5" height="102" fill="#8b5cf6"/>
+  <g font-family="'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="28" y="40" font-size="20" font-weight="700" fill="#f0f6fc">Encarregado na LGPD</text>
+    <text x="28" y="70" font-size="15" fill="#c9d4ea">Atuação do Encarregado na LGPD:</text>
+    <text x="28" y="91" font-size="15" fill="#c9d4ea">a função de orientar.</text>
+    <text x="28" y="125" font-size="13" font-weight="600" fill="#7aa2f7">Escola Virtual de Governo · 15h · 2026</text>
+  </g>
+</svg>

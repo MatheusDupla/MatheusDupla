@@ -9,21 +9,23 @@
 
 </div>
 
-## Sobre mim
+<h2 align="center">Sobre mim</h2>
 
-Desenvolvo soluções em **Python** que transformam processos manuais em rotinas automatizadas, e aplicações web do back-end à interface. Sou estudante de Engenharia de Software e venho aprofundando meus estudos em **engenharia de dados** e **BI**.
+Desenvolvo soluções em **Python** que transformam processos manuais em rotinas automatizadas, e aplicações web do back-end à interface. Sou estudante de Engenharia de Software e hoje foco meus estudos em **inteligência artificial** e **agentes de IA**.
 
-## Tecnologias
+Criei um **time de agentes de IA** que uso no dia a dia do desenvolvimento, cobrindo back-end, front-end, testes e segurança.
+
+<h2 align="center">Tecnologias</h2>
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=py,django,fastapi,flask,js,ts,react,html,css,bootstrap,postgres,aws,docker,git&perline=7" alt="Python, Django, FastAPI, Flask, JavaScript, TypeScript, React, HTML, CSS, Bootstrap, PostgreSQL, AWS, Docker e Git" />
 
-<sub>Dados: Pandas · Streamlit · Airflow</sub>
+<sub>IA: Agentes de IA &nbsp;|&nbsp; Dados: Pandas · Streamlit · Airflow</sub>
 
 </div>
 
-## Projetos em destaque
+<h2 align="center">Projetos em destaque</h2>
 
 <div align="center">
 
@@ -34,10 +36,19 @@ Desenvolvo soluções em **Python** que transformam processos manuais em rotinas
 
 </div>
 
-## Atividade
+<h2 align="center">Certificados</h2>
 
 <div align="center">
 
-<img width="80%" src="https://streak-stats.demolab.com/?user=MatheusMarafon&locale=pt_BR&background=0d1117&ring=3b82f6&fire=8b5cf6&currStreakLabel=7aa2f7&sideLabels=c9d4ea&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7f9f&hide_border=true&disable_animations=true" alt="Total e sequência de contribuições" />
+<img width="49%" src="assets/cert-lgpd.svg" alt="Como implementar a LGPD: bases, mecanismos e processos. Escola Virtual de Governo, 25h, 2026" />
+<img width="49%" src="assets/cert-encarregado.svg" alt="Atuação do Encarregado na LGPD: a função de orientar. Escola Virtual de Governo, 15h, 2026" />
+
+</div>
+
+<h2 align="center">Atividade</h2>
+
+<div align="center">
+
+<img width="65%" src="https://streak-stats.demolab.com/?user=MatheusMarafon&locale=pt_BR&background=0d1117&ring=3b82f6&fire=8b5cf6&currStreakLabel=7aa2f7&sideLabels=c9d4ea&currStreakNum=f0f6fc&sideNums=f0f6fc&dates=6e7f9f&hide_border=true&disable_animations=true" alt="Total e sequência de contribuições" />
 
 </div>
